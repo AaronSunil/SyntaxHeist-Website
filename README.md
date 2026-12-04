@@ -1,2 +1,2 @@
-# SyntaxHeist Website
-A prototype website for SYNTAXHEIST, Built with html, css and javascript (for interactivity).
+# SyntaxHeist 
+A prototype website for SyntaxHeist, Built with HTML, CSS and JAVASCRIPT (for interactivity).

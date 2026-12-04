@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SyntaxHeist - 24-Hour Hackathon | IEEE FISAT Student Branch</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-text">Syntax<span class="highlight">Heist</span> </span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#tracks" class="nav-link">Tracks & Prizes</a></li>
+        <li><a href="#schedule" class="nav-link">Schedule</a></li>
+        <li><a href="#venue" class="nav-link">Venue</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="register.html" class="btn btn-primary nav-cta">Register Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="badge">Organized by IEEE FISAT Student Branch</div>
+      <h1 class="hero-title">Syntax<span class="highlight">Heist</span></h1>
+      <p class="hero-subtitle">24 Hours of Code, Innovation & Pure Adrenaline</p>
+      
+      <div class="hero-details">
+        <div class="detail-card">
+          <span class="detail-icon">📅</span>
+          <div>
+            <strong>Date & Time</strong>
+            <p>20 March 2027, 10:00 AM – 21 March 2027, 10:00 AM</p>
+          </div>
+        </div>
+        <div class="detail-card">
+          <span class="detail-icon">⏱️</span>
+          <div>
+            <strong>Duration</strong>
+            <p>24 Hours Non-Stop</p>
+          </div>
+        </div>
+        <div class="detail-card">
+          <span class="detail-icon">📍</span>
+          <div>
+            <strong>Venue</strong>
+            <p>FISAT, Angamaly, Kerala</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="register.html" class="btn btn-primary btn-large">Join the Heist</a>
+        <a href="#about" class="btn btn-outline btn-large">Explore Event</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About <span class="highlight">SyntaxHeist</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>The Challenge</h3>
+          <p>SyntaxHeist is a premier 24-hour open-technology hackathon hosted by IEEE FISAT Student Branch. Bring your boldest ideas and turn them into prototype solutions before time runs out.</p>
+        </div>
+        <div class="about-card">
+          <h3>Who Can Join?</h3>
+          <p>Open to undergraduate and postgraduate students passionate about coding, design, hardware, AI, and problem-solving. Teams range from 1 to 4 members.</p>
+        </div>
+        <div class="about-card">
+          <h3>Why Participate?</h3>
+          <p>Compete for cash rewards, gain hands-on mentoring from technical leaders, connect with industry representatives, and win exclusive IEEE swag.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tracks & Prizes Section -->
+  <section id="tracks" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Hackathon <span class="highlight">Tracks</span></h2>
+        <p class="section-description">Choose your battleground under our open technology theme.</p>
+        <div class="title-underline"></div>
+      </div>
+      <div class="tracks-grid">
+        <div class="track-card">
+          <div class="track-icon">🤖</div>
+          <h3>AI & Machine Learning</h3>
+          <p>Build intelligent applications using LLMs, computer vision, predictive modeling, or autonomous agents.</p>
+        </div>
+        <div class="track-card">
+          <div class="track-icon">🌐</div>
+          <h3>Web & Mobile Tech</h3>
+          <p>Develop modern web applications, cross-platform mobile solutions, and scalable developer tools.</p>
+        </div>
+        <div class="track-card">
+          <div class="track-icon">🔐</div>
+          <h3>Cybersecurity & Blockchain</h3>
+          <p>Design privacy-focused protocols, decentralized applications, or automated security auditing tools.</p>
+        </div>
+        <div class="track-card">
+          <div class="track-icon">⚡</div>
+          <h3>Open Innovation</h3>
+          <p>Have an idea outside standard categories? Hardware, IoT, Sustainability, or EdTech—build it here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Timeline / Schedule -->
+  <section id="schedule" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">24-Hour <span class="highlight">Timeline</span></h2>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="timeline-filters">
+        <button class="filter-btn active" data-day="all">Full Schedule</button>
+        <button class="filter-btn" data-day="day1">Day 1 (Mar 20)</button>
+        <button class="filter-btn" data-day="day2">Day 2 (Mar 21)</button>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-day="day1">
+          <div class="timeline-time">20 Mar - 08:30 AM</div>
+          <div class="timeline-content">
+            <h4>Check-in & Reporting</h4>
+            <p>Verification, breakfast, and badge allocation at FISAT Main Auditorium.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day1">
+          <div class="timeline-time">20 Mar - 10:00 AM</div>
+          <div class="timeline-content">
+            <h4>Opening Ceremony & Hack Begins</h4>
+            <p>Keynote address, rules announcement, and official countdown clock start.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day1">
+          <div class="timeline-time">20 Mar - 01:30 PM</div>
+          <div class="timeline-content">
+            <h4>Lunch & Mentoring Round 1</h4>
+            <p>Refuel and receive initial feedback on project scope from industry mentors.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day1">
+          <div class="timeline-time">20 Mar - 08:00 PM</div>
+          <div class="timeline-content">
+            <h4>Mentoring Round 2 & Dinner</h4>
+            <p>Mid-way milestone evaluations and dinner break.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day2">
+          <div class="timeline-time">21 Mar - 00:00 AM</div>
+          <div class="timeline-content">
+            <h4>Midnight Energy Boost</h4>
+            <p>Gaming mini-challenges, coffee bar, and snacks.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day2">
+          <div class="timeline-time">21 Mar - 08:00 AM</div>
+          <div class="timeline-content">
+            <h4>Code Freeze Warning & Breakfast</h4>
+            <p>Final polishing, repository check-ins, and demo preparations.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-day="day2">
+          <div class="timeline-time">21 Mar - 10:00 AM</div>
+          <div class="timeline-content">
+            <h4>Hack Ends & Jury Pitching</h4>
+            <p>Final project submissions followed by team presentations to the jury.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venue Section -->
+  <section id="venue" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Event <span class="highlight">Venue</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="venue-grid">
+        <div class="venue-info">
+          <h3>Federal Institute of Science and Technology (FISAT)</h3>
+          <p>Hormis Nagar, Mookkannoor, Angamaly, Kerala 683577</p>
+          <ul class="venue-list">
+            <li>🚗 15 minutes from Cochin International Airport (COK)</li>
+            <li>🚆 10 minutes from Angamaly (AFK) Railway Station</li>
+            <li>🚌 Direct bus connectivity from Angamaly Bus Stand</li>
+          </ul>
+          <a href="https://maps.google.com/?q=Federal+Institute+of+Science+and+Technology+Angamaly" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View on Google Maps ↗</a>
+        </div>
+        <div class="venue-card">
+          <div class="venue-badge">Host Campus</div>
+          <h4>FISAT Innovation Hub</h4>
+          <p>High-speed Wi-Fi, continuous power backup, dedicated rest zones, and meals provided throughout the 24-hour period.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">What is the maximum team size? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Teams can consist of 1 to 4 members. You can register individually or as a complete group.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Is there a registration fee? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Registration details and nominal entry requirements (if applicable) are outlined on the registration portal.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What should I bring to the venue? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Bring your laptop, charger, valid student ID card, extension cord (optional), hardware components (if relevant), and personal essentials.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Are food and accommodation provided? <span class="faq-icon">+</span></button>
+          <div class="faq-answer">
+            <p>Yes! Meals, snacks, coffee, and dedicated rest areas are provided for all registered attendees over the 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Syntax<span class="highlight">Heist</span></h3>
+        <p>Organized by IEEE FISAT Student Branch</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#tracks">Tracks</a></li>
+          <li><a href="index.html#schedule">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: ieee@fisat.ac.in</p>
+        <p>Phone: +91 99465 13151</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2027 IEEE FISAT Student Branch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

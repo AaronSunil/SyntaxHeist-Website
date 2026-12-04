@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | SyntaxHeist - IEEE FISAT Student Branch</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-text">Syntax<span class="highlight">Heist</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#tracks" class="nav-link">Tracks</a></li>
+        <li><a href="index.html#schedule" class="nav-link">Schedule</a></li>
+        <li><a href="index.html#venue" class="nav-link">Venue</a></li>
+        <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+        <li><a href="register.html" class="btn btn-primary nav-cta">Register Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Registration Header Banner -->
+  <header class="page-banner">
+    <div class="container">
+      <h1>Participant <span class="highlight">Registration</span></h1>
+      <p>Secure your spot for the 24-hour hackathon on 20–21 March 2027</p>
+    </div>
+  </header>
+
+  <!-- Registration Main Section -->
+  <main class="section">
+    <div class="container">
+      <div class="form-wrapper">
+
+        <!-- Dynamic Success Banner (Hidden by default) -->
+        <div id="confirmationBox" class="confirmation-box hidden">
+          <div class="success-icon">✓</div>
+          <h2>Registration Successful!</h2>
+          <p>Thank you for registering for <strong>SyntaxHeist 2027</strong>. A confirmation email has been dispatched to your team leader.</p>
+          <div id="summaryContent" class="summary-card"></div>
+          <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+        </div>
+
+        <!-- Registration Form -->
+        <form id="registrationForm" class="registration-form" novalidate>
+          <div class="form-header">
+            <h2>Team & Participant Details</h2>
+            <p>Please complete all required fields (*)</p>
+          </div>
+
+          <!-- Section 1: Team & Lead Info -->
+          <fieldset class="form-group-section">
+            <legend>1. Team Information</legend>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="teamName">Team Name *</label>
+                <input type="text" id="teamName" name="teamName" placeholder="e.g. CyberPunks" required>
+                <span class="error-msg" id="teamNameError">Please enter a team name.</span>
+              </div>
+
+              <div class="input-group">
+                <label for="teamSize">Team Size *</label>
+                <select id="teamSize" name="teamSize" required>
+                  <option value="1">1 Member (Solo)</option>
+                  <option value="2">2 Members</option>
+                  <option value="3">3 Members</option>
+                  <option value="4" selected>4 Members</option>
+                </select>
+              </div>
+
+              <div class="input-group">
+                <label for="institution">College / Institution *</label>
+                <input type="text" id="institution" name="institution" placeholder="e.g. FISAT Angamaly" required>
+                <span class="error-msg" id="institutionError">Please enter your institution name.</span>
+              </div>
+
+              <div class="input-group">
+                <label for="preferredTrack">Preferred Track *</label>
+                <select id="preferredTrack" name="preferredTrack" required>
+                  <option value="">-- Select a Track --</option>
+                  <option value="AI & Machine Learning">AI & Machine Learning</option>
+                  <option value="Web & Mobile Tech">Web & Mobile Tech</option>
+                  <option value="Cybersecurity & Blockchain">Cybersecurity & Blockchain</option>
+                  <option value="Open Innovation">Open Innovation</option>
+                </select>
+                <span class="error-msg" id="trackError">Please select a track.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Section 2: Team Leader Info -->
+          <fieldset class="form-group-section">
+            <legend>2. Team Leader Details</legend>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="leaderName">Full Name *</label>
+                <input type="text" id="leaderName" name="leaderName" placeholder="John Doe" required>
+                <span class="error-msg" id="leaderNameError">Please enter team leader's name.</span>
+              </div>
+
+              <div class="input-group">
+                <label for="leaderEmail">Email Address *</label>
+                <input type="email" id="leaderEmail" name="leaderEmail" placeholder="john@example.com" required>
+                <span class="error-msg" id="leaderEmailError">Please enter a valid email address.</span>
+              </div>
+
+              <div class="input-group full-width">
+                <label for="leaderPhone">Contact Phone Number *</label>
+                <input type="tel" id="leaderPhone" name="leaderPhone" placeholder="95837 48593" required>
+                <span class="error-msg" id="leaderPhoneError">Please enter a 10-digit phone number.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Section 3: Dynamic Additional Members -->
+          <fieldset class="form-group-section" id="membersSection">
+            <legend>3. Team Member Details</legend>
+            <div id="dynamicMembersContainer">
+              <!-- Dynamically rendered inputs via script.js -->
+            </div>
+          </fieldset>
+
+          <!-- Section 4: Rules Agreement -->
+          <fieldset class="form-group-section">
+            <div class="checkbox-group">
+              <input type="checkbox" id="agreeRules" name="agreeRules" required>
+              <label for="agreeRules">I confirm that all details provided are accurate and my team agrees to abide by the event rules and IEEE code of conduct. *</label>
+            </div>
+            <span class="error-msg" id="agreeRulesError">You must agree to the rules before submitting.</span>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary btn-block">Complete Registration</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Syntax<span class="highlight">Heist</span></h3>
+        <p>Organized by IEEE FISAT Student Branch</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#tracks">Tracks</a></li>
+          <li><a href="index.html#schedule">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: ieee@fisat.ac.in</p>
+        <p>Phone: +91 99465 13151</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2027 IEEE FISAT Student Branch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
